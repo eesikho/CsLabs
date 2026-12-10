@@ -1,0 +1,22 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GameServer", "GameServer\GameServer.csproj", "{1ADE27E8-6ADE-4D74-8F09-066F38CA6851}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GameServer.Tests", "GameServer.Tests\GameServer.Tests.csproj", "{82A44A11-3CF5-474D-8D3A-2C3AB273D78F}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{1ADE27E8-6ADE-4D74-8F09-066F38CA6851}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1ADE27E8-6ADE-4D74-8F09-066F38CA6851}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1ADE27E8-6ADE-4D74-8F09-066F38CA6851}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1ADE27E8-6ADE-4D74-8F09-066F38CA6851}.Release|Any CPU.Build.0 = Release|Any CPU
+		{82A44A11-3CF5-474D-8D3A-2C3AB273D78F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{82A44A11-3CF5-474D-8D3A-2C3AB273D78F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{82A44A11-3CF5-474D-8D3A-2C3AB273D78F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{82A44A11-3CF5-474D-8D3A-2C3AB273D78F}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
