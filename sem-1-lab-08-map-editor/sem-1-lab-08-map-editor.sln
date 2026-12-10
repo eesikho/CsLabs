@@ -1,0 +1,22 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MapEditor", "MapEditor\MapEditor.csproj", "{1A6335F3-6EB5-4460-83F7-0CD02536A1D5}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MapEditor.Tests", "MapEditor.Tests\MapEditor.Tests.csproj", "{700F2E77-122D-43A0-B681-5462BA5A9375}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{1A6335F3-6EB5-4460-83F7-0CD02536A1D5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1A6335F3-6EB5-4460-83F7-0CD02536A1D5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1A6335F3-6EB5-4460-83F7-0CD02536A1D5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1A6335F3-6EB5-4460-83F7-0CD02536A1D5}.Release|Any CPU.Build.0 = Release|Any CPU
+		{700F2E77-122D-43A0-B681-5462BA5A9375}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{700F2E77-122D-43A0-B681-5462BA5A9375}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{700F2E77-122D-43A0-B681-5462BA5A9375}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{700F2E77-122D-43A0-B681-5462BA5A9375}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
