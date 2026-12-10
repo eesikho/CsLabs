@@ -1,0 +1,22 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "InventoryStacks", "InventoryStacks\InventoryStacks.csproj", "{430B7983-D52C-4FDA-8C86-809E16D2DB22}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "InventoryStacks.Tests", "InventoryStacks.Tests\InventoryStacks.Tests.csproj", "{4110FDF0-0F22-4358-AC92-59286F1194F7}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{430B7983-D52C-4FDA-8C86-809E16D2DB22}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{430B7983-D52C-4FDA-8C86-809E16D2DB22}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{430B7983-D52C-4FDA-8C86-809E16D2DB22}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{430B7983-D52C-4FDA-8C86-809E16D2DB22}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4110FDF0-0F22-4358-AC92-59286F1194F7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4110FDF0-0F22-4358-AC92-59286F1194F7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4110FDF0-0F22-4358-AC92-59286F1194F7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4110FDF0-0F22-4358-AC92-59286F1194F7}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
