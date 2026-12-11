@@ -88,23 +88,28 @@ class Program
         Console.WriteLine("Инвернтарь:");
         DisplayStacks(stacks);
         Console.WriteLine();
-        
-        if (TryReadNumber("Введите номер стопки: ", out int numberItemStack1) && numberItemStack1 >= 0 && numberItemStack1 <  stacks.Count)
+
+        if (!TryReadStackIndex(stacks, out int itemStacks1))
         {
-            if (TryReadNumber("Введите номер стопки: ", out int numberItemStack2) && numberItemStack2 >= 0 && numberItemStack2 <  stacks.Count)
-            {
-                if (numberItemStack1 == numberItemStack2)
-                {
-                    Console.WriteLine("Выберите две разные стопки.");
-                    return;
-                }
-                ItemStack combined = stacks[numberItemStack1] + stacks[numberItemStack2];
-                stacks[numberItemStack1] = combined;
-                stacks.RemoveAt(numberItemStack2);
-                
-                Console.WriteLine($"Итог: {combined}");
-            }
+            return;
         }
+        
+        if (!TryReadStackIndex(stacks, out int itemStacks2))
+        {
+            return;
+        }
+
+        if (itemStacks1 == itemStacks2)
+        {
+            Console.WriteLine("Выберите две разные стопки");
+            return;
+        }
+        
+        ItemStack combined = stacks[itemStacks1] + stacks[itemStacks2];
+        stacks[itemStacks1] = combined;
+        stacks.RemoveAt(itemStacks2);
+
+        Console.WriteLine($"Итог: {combined}");
     }
 
     private static void SplitStackMenu(List<ItemStack> stacks)
@@ -113,14 +118,8 @@ class Program
         DisplayStacks(stacks);
         Console.WriteLine();
         
-        if (!TryReadNumber("Введите номер стопки: ", out int index))
+        if (!TryReadStackIndex(stacks, out int index))
         {
-            return;
-        }
-
-        if (index < 0 || index >= stacks.Count)
-        {
-            Console.WriteLine("Такой стопки нет");
             return;
         }
 
@@ -148,30 +147,34 @@ class Program
         DisplayStacks(stacks);
         Console.WriteLine();
         
-        if (TryReadNumber("Введите номер стопки: ", out int numberItemStack1) && numberItemStack1 >= 0 && numberItemStack1 <  stacks.Count)
+        if (!TryReadStackIndex(stacks, out int itemStacks1))
         {
-            if (TryReadNumber("Введите номер стопки: ", out int numberItemStack2) && numberItemStack2 >= 0 && numberItemStack2 <  stacks.Count)
-            {
-                ItemStack first = stacks[numberItemStack1];
-                ItemStack second = stacks[numberItemStack2];
+            return;
+        }
+        
+        if (!TryReadStackIndex(stacks, out int itemStacks2))
+        {
+            return;
+        }
+        
+        ItemStack first = stacks[itemStacks1];
+        ItemStack second = stacks[itemStacks2];
 
-                if (first.Item != second.Item)
-                {
-                    Console.WriteLine("В стопках разные предметы");
-                }
-                else if (first < second)
-                {
-                    Console.WriteLine("В первой стопке меньше предметов");
-                }
-                else if (first > second)
-                {
-                    Console.WriteLine("В первой стопке больше предметов");
-                }
-                else
-                {
-                    Console.WriteLine("Стопки равны");
-                }
-            }
+        if (first.Item != second.Item)
+        {
+            Console.WriteLine("В стопках разные предметы");
+        }
+        else if (first < second)
+        {
+            Console.WriteLine("В первой стопке меньше предметов");
+        }
+        else if (first > second)
+        {
+            Console.WriteLine("В первой стопке больше предметов");
+        }
+        else
+        {
+            Console.WriteLine("Стопки равны");
         }
     }
     private static List<ItemStack> LoadStacks(string filePath)
@@ -200,6 +203,22 @@ class Program
         
         Console.WriteLine("Введите целое число!");
         return false;
+    }
+    
+    private static bool TryReadStackIndex(List<ItemStack> stacks, out int index)
+    {
+        if (!TryReadNumber("Введите номер стопки: ", out index))
+        {
+            return false;
+        }
+
+        if (index < 0 || index >= stacks.Count)
+        {
+            Console.WriteLine("Такой стопки нет");
+            return false;
+        }
+
+        return true;
     }
 
     private static void DisplayStacks(List<ItemStack> stacks)
